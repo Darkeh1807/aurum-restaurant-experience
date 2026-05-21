@@ -1,0 +1,10 @@
+{
+  "name": "restaurant-site",
+  "version": "1.0.0",
+  "scripts": {
+    "dev": "serve ."
+  },
+  "dependencies": {
+    "serve": "^14.2.6"
+  }
+}
